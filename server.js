@@ -3,7 +3,7 @@ const express = require("express");
 const db = require("./database");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 app.use(express.json());
 app.use(express.static("public"));
@@ -133,8 +133,8 @@ app.post("/api/attendance", (req, res) => {
 
 
 // Start the server
-app.listen(PORT, () => {
-    console.log(`AttendEase server running at http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`AttendEase server running on port ${PORT}`);
 });
 // GET attendance percentage for every student
 app.get("/api/attendance/summary", (req, res) => {
