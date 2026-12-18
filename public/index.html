@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+    <HTML lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width" , initial-scale="1.0">
+            <title>AttendEase | Dashboard</title>
+            <link rel="stylesheet" href="style.css">
+        </head>
+
+        <body>
+            <h1>AttendEase</h1>
+                 <p>Student Attendance Management System</p>
+                    <h2>Dashboard</h2> 
+                <div class="stats">
+        <div class="card">
+            <h3>Total Students</h3>
+            <p id="totalStudents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Present Today</h3>
+            <p id="presentStudents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Absent Today</h3>
+            <p id="absentStudents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Late Today</h3>
+            <p id="lateStudents">0</p>
+        </div>
+    </div>
+
+
+<h2>Register New Student</h2>
+
+<form id="studentForm">
+
+    <label>Student ID:</label>
+    <input type="text" id="studentId" placeholder="Enter student ID" required>
+
+    <label>Student Name:</label>
+    <input type="text" id="studentName" placeholder="Enter student name" required>
+
+    <button type="submit">Register Student</button>
+
+</form>
+
+    <h2>Student Records</h2>
+
+<label for="attendanceDate">Attendance Date:</label>
+<input type="date" id="attendanceDate">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Name</th>
+                <th>Attendance</th>
+                <th>Attendance %</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable">
+        </tbody>
+    </table>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
